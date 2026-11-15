@@ -50,16 +50,6 @@ The Tebex store is the main home for current RealitySucksRP releases, package de
 
 **Enhanced:** https://reality-sucks-rp-webstore.tebex.io/category/enhanced
 
-### Featured Commercial Resource — RS Phone
-
-<a href="https://reality-sucks-rp-webstore.tebex.io/package/7628037"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/d97a2f024cb167426b0b56e3c7562a3344830f23.png" width="640" alt="RS Phone official product screenshot"></a>
-
-RS Phone brings a full roleplay smartphone to Qbox, QBCore, ESX and standalone FiveM servers. The commercial full-source resource includes persistent communication and media, a camera and Gallery, banking, social apps, maps, drone controls, mountable recon cameras, handset and icon customization, and Legacy/Enhanced compatibility.
-
-[Explore screenshots and features on GitHub](rs-phone/README.md) · [Interactive phone gallery](https://realitysucksrp.github.io/rs-phone/) · [Get RS Phone on Tebex](https://reality-sucks-rp-webstore.tebex.io/package/7628037) · [Video preview](https://youtu.be/9l_bJ7YQeyc)
-
-**RS Phone is a paid commercial resource. Its source files are distributed to licensed customers through Tebex, not through this public repository.**
-
 ## Free Scripts and Community Releases
 
 Browse the [Free Scripts Store](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts) and the free community projects below. Browse [the website catalog](https://realitysucksrp.github.io/#open-source) for the full screenshot galleries. Source access, dependencies and licenses vary by resource; check its listing.
