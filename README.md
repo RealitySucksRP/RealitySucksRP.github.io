@@ -6,7 +6,7 @@
   <a href="https://reality-sucks-rp-webstore.tebex.io/"><img src="https://img.shields.io/badge/BROWSE%20THE-TEBEX%20STORE-ff6a00?style=for-the-badge" alt="Browse RealitySucksRP Tebex Store"></a>
   <a href="https://realitysucksrp.github.io/"><img src="https://img.shields.io/badge/VIEW-REALITYSUCKSRP%20SITE-111111?style=for-the-badge" alt="RealitySucksRP Website"></a>
   <a href="https://discord.gg/e9V3rPHySx"><img src="https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=for-the-badge" alt="Join RealitySucksRP Discord"></a>
-  <a href="https://www.youtube.com/@RealitySucksRP"><img src="https://img.shields.io/badge/WATCH-YOUTUBE-red?style=for-the-badge" alt="RealitySucksRP YouTube"></a>
+  <a href="https://www.youtube.com/@RealitySucks_Scripts"><img src="https://img.shields.io/badge/WATCH-YOUTUBE-red?style=for-the-badge" alt="RealitySucksRP YouTube"></a>
 </p>
 
 I love making FiveM scripts and running wild in GTA, but I also enjoy building complete servers. I build my own systems, test them in my own server builds and configure complete setups around what the server owner actually wants.
