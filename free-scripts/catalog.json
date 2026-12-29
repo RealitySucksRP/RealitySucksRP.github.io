@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-11-06",
+  "checkedOn": "2026-12-29",
   "category": "https://reality-sucks-rp-webstore.tebex.io/category/free-scripts",
   "resources": [
     {
@@ -28,7 +28,8 @@
           "source": "https://dunb17ur4ymx4.cloudfront.net/packages/images/16352e984f64f3eccd6b6678675bd8190218e798.png",
           "path": "images/free-scripts/rs-90sbeeper-3.webp"
         }
-      ]
+      ],
+      "download": "https://github.com/RealitySucksRP/rs-90sbeeper/releases/latest/download/rs-90sbeeper.zip"
     },
     {
       "slug": "rs-hudlife",
@@ -65,10 +66,10 @@
     },
     {
       "slug": "rs-ai-doc",
-      "title": "RS AI DOC — Zombie EMS Rescue",
+      "title": "RS NPC EMS — Dr. Graves",
       "tebex": "https://reality-sucks-rp-webstore.tebex.io/category/free-scripts",
       "category": "Medical + Survival",
-      "description": "No EMS on duty? Dr. Graves answers the call. This voiced zombie medic drives an ambulance to injured players, examines them and performs CPR. Medical animations, emergency response and an undead personality bring a memorable rescue service to survival and city RP.",
+      "description": "Dr. Graves answers medic calls, drives an ambulance to injured players, performs scripted examination and CPR-style treatment, and uses the configured medical provider to heal or revive. Includes prerecorded dialogue and framework adapters.",
       "features": [
         "AI ambulance response",
         "Injury examination and CPR",
@@ -152,7 +153,8 @@
           "source": "https://dunb17ur4ymx4.cloudfront.net/packages/images/ecbccb43c92728bad72628dffa558b9f694ea015.png",
           "path": "images/free-scripts/rsgta-progressbar-2.webp"
         }
-      ]
+      ],
+      "download": "https://github.com/RealitySucksRP/rsgta-progressbar/releases/latest/download/progressbar.zip"
     },
     {
       "slug": "miami-inventory",
@@ -180,7 +182,8 @@
           "source": "https://dunb17ur4ymx4.cloudfront.net/packages/images/512c71539ff6d997e89cb90fb293f46184572c80.png",
           "path": "images/free-scripts/miami-inventory-3.webp"
         }
-      ]
+      ],
+      "download": "https://github.com/RealitySucksRP/ox_inventory-Reworked-Miami-Edition/releases/latest/download/ox_inventory.zip"
     },
     {
       "slug": "rs-visualdirector",
@@ -231,7 +234,8 @@
           "source": "https://dunb17ur4ymx4.cloudfront.net/packages/images/bea64c4d6555016926ec2d1c3633f3122083ae14.png",
           "path": "images/free-scripts/zombie-inventory-2.webp"
         }
-      ]
+      ],
+      "download": "https://github.com/RealitySucksRP/qb-inventory-Zombie-Menu-UI/releases/latest/download/qb-inventory-zombie.zip"
     },
     {
       "slug": "punk-inventory",
@@ -251,7 +255,8 @@
           "source": "https://dunb17ur4ymx4.cloudfront.net/packages/images/04e183328bc48f4387978cd5fab9f47c48154279.png",
           "path": "images/free-scripts/punk-inventory-1.webp"
         }
-      ]
+      ],
+      "download": "https://github.com/RealitySucksRP/qb-inventory-reworked-images-in-menu/releases/latest/download/qb-inventory-punk.zip"
     },
     {
       "slug": "rs-tunerchip",
@@ -399,6 +404,134 @@
       "source": "https://github.com/RealitySucksRP/rsgta-progressbar-classic",
       "download": "https://github.com/RealitySucksRP/rsgta-progressbar-classic/releases/latest/download/rsgta-progressbar.zip",
       "images": []
+    },
+    {
+      "slug": "rs-cargun",
+      "title": "RS Car Gun",
+      "category": "Standalone",
+      "description": "Launch selected in-game vehicles from supported firearms. Search vehicles, save favorites, select random shots, and tune launch speed and effects. Includes configurable ACE access and cleanup.",
+      "features": [
+        "Searchable vehicle catalog and favorites",
+        "Launch speed, paint, spin and impact effects",
+        "Standalone with configurable permissions"
+      ],
+      "source": "https://github.com/RealitySucksRP/rs-cargun",
+      "download": "https://github.com/RealitySucksRP/rs-cargun/releases/latest/download/rs-cargun.zip",
+      "images": [
+        {
+          "source": "https://raw.githubusercontent.com/RealitySucksRP/rs-cargun/main/docs/images/rs-cargun-preview.webp",
+          "path": "images/free-scripts/rs-cargun-cover.webp"
+        }
+      ],
+      "artworkLabel": "Browser-rendered interface preview with sample vehicles"
+    },
+    {
+      "slug": "rs-airbags",
+      "title": "RS Airbags",
+      "category": "Vehicles",
+      "description": "Pneumatic air suspension with Street and Show modes, automatic parking stance, saved presets, air-release effects, and mechanic installation and removal.",
+      "features": [
+        "Street height control and Show bounce",
+        "Automatic parking stance and driving height",
+        "Purchased-vehicle and inventory integrations"
+      ],
+      "source": "https://github.com/RealitySucksRP/rs-airbags",
+      "download": "https://github.com/RealitySucksRP/rs-airbags/releases/latest/download/rs-airbags.zip",
+      "images": [
+        {
+          "source": "https://raw.githubusercontent.com/RealitySucksRP/rs-airbags/main/docs/images/rs-airbags-cover.webp",
+          "path": "images/free-scripts/rs-airbags-cover.webp"
+        }
+      ],
+      "artworkLabel": "Resource artwork",
+      "tebex": "https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"
+    },
+    {
+      "slug": "rs-banking",
+      "title": "RS Banking",
+      "category": "Economy",
+      "description": "A banking tablet and ATM system with account tools, financial planning, scheduled transfers, savings goals and recovery-aware transactions. All balances are in-game currency.",
+      "features": [
+        "Bank tablet and ATM interfaces",
+        "Savings goals and financial planning",
+        "Qbox, QBCore and ESX integration"
+      ],
+      "source": "https://github.com/RealitySucksRP/rs-banking",
+      "download": "https://github.com/RealitySucksRP/rs-banking/releases/latest/download/rs-banking.zip",
+      "images": [
+        {
+          "source": "https://raw.githubusercontent.com/RealitySucksRP/rs-banking/main/docs/images/rs-release-cover.webp",
+          "path": "images/free-scripts/rs-banking-cover.webp"
+        }
+      ],
+      "artworkLabel": "Resource artwork",
+      "video": "https://youtu.be/NKLD2-LUT0U",
+      "tebex": "https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"
+    },
+    {
+      "slug": "rs-blackmarket",
+      "title": "RS Black Market",
+      "category": "Economy",
+      "description": "Configurable underground trading for FiveM, with a themed storefront and provider adapters. Set up the inventory, payments and access rules for your server.",
+      "features": [
+        "Configurable catalog and stock",
+        "Themed store interface",
+        "Framework and inventory adapters"
+      ],
+      "source": "https://github.com/RealitySucksRP/rs-blackmarket",
+      "download": "https://github.com/RealitySucksRP/rs-blackmarket/releases/latest/download/rs-blackmarket.zip",
+      "images": [
+        {
+          "source": "https://raw.githubusercontent.com/RealitySucksRP/rs-blackmarket/main/docs/images/rs-release-cover.webp",
+          "path": "images/free-scripts/rs-blackmarket-cover.webp"
+        }
+      ],
+      "artworkLabel": "Resource artwork",
+      "video": "https://youtu.be/IRbK0EHCSSY",
+      "tebex": "https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"
+    },
+    {
+      "slug": "rs-phone",
+      "title": "RS Phone",
+      "category": "Communication",
+      "description": "A full-source FiveM smartphone with calls, messaging, camera and media, social apps, businesses, maps, banking, and Drone and Recon tools.",
+      "features": [
+        "Phone communication and media apps",
+        "Drone and Recon tools",
+        "Framework and provider integrations"
+      ],
+      "source": "https://github.com/RealitySucksRP/rs-phone-",
+      "download": "https://github.com/RealitySucksRP/rs-phone-/releases/latest/download/rs-phone.zip",
+      "images": [
+        {
+          "source": "https://raw.githubusercontent.com/RealitySucksRP/rs-phone-/main/docs/images/rs-release-cover.webp",
+          "path": "images/free-scripts/rs-phone-cover.webp"
+        }
+      ],
+      "artworkLabel": "Resource artwork",
+      "video": "https://www.youtube.com/watch?v=9l_bJ7YQeyc",
+      "tebex": "https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"
+    },
+    {
+      "slug": "rs-crosshair",
+      "title": "RS Crosshair",
+      "category": "Interface",
+      "description": "Customize your FiveM aiming reticle through the included crosshair interface and settings.",
+      "features": [
+        "Customizable crosshair appearance",
+        "In-game settings interface",
+        "Full editable source"
+      ],
+      "source": "https://github.com/RealitySucksRP/rs-crosshair",
+      "download": "https://github.com/RealitySucksRP/rs-crosshair/releases/latest/download/rs-crosshair.zip",
+      "images": [
+        {
+          "source": "https://raw.githubusercontent.com/RealitySucksRP/rs-crosshair/main/docs/images/rs-release-cover.webp",
+          "path": "images/free-scripts/rs-crosshair-cover.webp"
+        }
+      ],
+      "artworkLabel": "Resource artwork",
+      "tebex": "https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"
     }
   ]
 }

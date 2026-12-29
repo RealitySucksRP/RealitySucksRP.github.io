@@ -70,7 +70,7 @@ Make getting into a vehicle part of the experience. HUDLife combines 921 vehicle
 
 [Get free on Tebex](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts) · [GitHub source](https://github.com/RealitySucksRP/rs-lilhudlife) · [YouTube preview](https://youtu.be/Qo-D0QyAktE?si=4PsVCghqGk1oWjxU)
 
-### RS AI DOC — Zombie EMS Rescue
+### RS NPC EMS — Dr. Graves
 
 <a href="https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"><img src="images/free-scripts/rs-ai-doc-1.webp" width="640" alt="RS AI DOC — Zombie EMS Rescue"></a>
 
@@ -153,6 +153,54 @@ Bundled interface concept artwork is shown above. Back up and preserve your live
 A FiveM seatbelt and harness with live strap alignment, player presets, and server-wide defaults. Derived from Qbox-project/qbx_seatbelt.
 
 [GitHub source](https://github.com/RealitySucksRP/rs-seatbelt) · [Download ZIP](https://github.com/RealitySucksRP/rs-seatbelt/releases/latest/download/rs-seatbelt.zip) · [Free Scripts Store](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
+
+### RS Car Gun
+
+<a href="https://github.com/RealitySucksRP/rs-cargun"><img src="images/free-scripts/rs-cargun-cover.webp" width="640" alt="RS Car Gun — Browser-rendered interface preview with sample vehicles"></a>
+
+Launch selected in-game vehicles from supported firearms. Search vehicles, save favorites, select random shots, and tune launch speed and effects. Includes configurable ACE access and cleanup.
+
+[Download ZIP](https://github.com/RealitySucksRP/rs-cargun/releases/latest/download/rs-cargun.zip) · [GitHub Source](https://github.com/RealitySucksRP/rs-cargun)
+
+### RS Airbags
+
+<a href="https://github.com/RealitySucksRP/rs-airbags"><img src="images/free-scripts/rs-airbags-cover.webp" width="640" alt="RS Airbags — Resource artwork"></a>
+
+Pneumatic air suspension with Street and Show modes, automatic parking stance, saved presets, air-release effects, and mechanic installation and removal.
+
+[Download ZIP](https://github.com/RealitySucksRP/rs-airbags/releases/latest/download/rs-airbags.zip) · [GitHub Source](https://github.com/RealitySucksRP/rs-airbags) · [Free Scripts Store](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
+
+### RS Banking
+
+<a href="https://github.com/RealitySucksRP/rs-banking"><img src="images/free-scripts/rs-banking-cover.webp" width="640" alt="RS Banking — Resource artwork"></a>
+
+A banking tablet and ATM system with account tools, financial planning, scheduled transfers, savings goals and recovery-aware transactions. All balances are in-game currency.
+
+[Download ZIP](https://github.com/RealitySucksRP/rs-banking/releases/latest/download/rs-banking.zip) · [GitHub Source](https://github.com/RealitySucksRP/rs-banking) · [Free Scripts Store](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts) · [Video preview](https://youtu.be/NKLD2-LUT0U)
+
+### RS Black Market
+
+<a href="https://github.com/RealitySucksRP/rs-blackmarket"><img src="images/free-scripts/rs-blackmarket-cover.webp" width="640" alt="RS Black Market — Resource artwork"></a>
+
+Configurable underground trading for FiveM, with a themed storefront and provider adapters. Set up the inventory, payments and access rules for your server.
+
+[Download ZIP](https://github.com/RealitySucksRP/rs-blackmarket/releases/latest/download/rs-blackmarket.zip) · [GitHub Source](https://github.com/RealitySucksRP/rs-blackmarket) · [Free Scripts Store](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts) · [Video preview](https://youtu.be/IRbK0EHCSSY)
+
+### RS Phone
+
+<a href="https://github.com/RealitySucksRP/rs-phone-"><img src="images/free-scripts/rs-phone-cover.webp" width="640" alt="RS Phone — Resource artwork"></a>
+
+A full-source FiveM smartphone with calls, messaging, camera and media, social apps, businesses, maps, banking, and Drone and Recon tools.
+
+[Download ZIP](https://github.com/RealitySucksRP/rs-phone-/releases/latest/download/rs-phone.zip) · [GitHub Source](https://github.com/RealitySucksRP/rs-phone-) · [Free Scripts Store](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts) · [Video preview](https://www.youtube.com/watch?v=9l_bJ7YQeyc)
+
+### RS Crosshair
+
+<a href="https://github.com/RealitySucksRP/rs-crosshair"><img src="images/free-scripts/rs-crosshair-cover.webp" width="640" alt="RS Crosshair — Resource artwork"></a>
+
+Customize your FiveM aiming reticle through the included crosshair interface and settings.
+
+[Download ZIP](https://github.com/RealitySucksRP/rs-crosshair/releases/latest/download/rs-crosshair.zip) · [GitHub Source](https://github.com/RealitySucksRP/rs-crosshair) · [Free Scripts Store](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
 
 ### More Free Community Projects
 
