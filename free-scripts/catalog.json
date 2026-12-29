@@ -419,11 +419,24 @@
       "download": "https://github.com/RealitySucksRP/rs-cargun/releases/latest/download/rs-cargun.zip",
       "images": [
         {
-          "source": "https://raw.githubusercontent.com/RealitySucksRP/rs-cargun/main/docs/images/rs-cargun-preview.webp",
-          "path": "images/free-scripts/rs-cargun-cover.webp"
+          "source": "https://dunb17ur4ymx4.cloudfront.net/packages/images/827ce629e123bcedd79baa65f62ef87f6c74edb0.png",
+          "path": "images/free-scripts/rs-cargun-1.webp"
+        },
+        {
+          "source": "https://dunb17ur4ymx4.cloudfront.net/packages/images/ad39d606d45baf4ae408ef91813163c8666e57e9.png",
+          "path": "images/free-scripts/rs-cargun-2.webp"
+        },
+        {
+          "source": "https://dunb17ur4ymx4.cloudfront.net/packages/images/98de1670d3a33df72a4eae773d2bef1bd520709d.png",
+          "path": "images/free-scripts/rs-cargun-3.webp"
+        },
+        {
+          "source": "https://dunb17ur4ymx4.cloudfront.net/packages/images/f9d0062aed4d62619936c32e201969e2c1d699f5.png",
+          "path": "images/free-scripts/rs-cargun-4.webp"
         }
       ],
-      "artworkLabel": "Browser-rendered interface preview with sample vehicles"
+      "artworkLabel": "Official listing images",
+      "video": "https://youtu.be/7hQy0ww64vQ"
     },
     {
       "slug": "rs-airbags",

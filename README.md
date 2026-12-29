@@ -156,11 +156,13 @@ A FiveM seatbelt and harness with live strap alignment, player presets, and serv
 
 ### RS Car Gun
 
-<a href="https://github.com/RealitySucksRP/rs-cargun"><img src="images/free-scripts/rs-cargun-cover.webp" width="640" alt="RS Car Gun — Browser-rendered interface preview with sample vehicles"></a>
+<a href="https://github.com/RealitySucksRP/rs-cargun"><img src="images/free-scripts/rs-cargun-1.webp" width="640" alt="RS Car Gun — Official listing images"></a>
 
 Launch selected in-game vehicles from supported firearms. Search vehicles, save favorites, select random shots, and tune launch speed and effects. Includes configurable ACE access and cleanup.
 
 [Download ZIP](https://github.com/RealitySucksRP/rs-cargun/releases/latest/download/rs-cargun.zip) · [GitHub Source](https://github.com/RealitySucksRP/rs-cargun)
+
+[Video preview](https://youtu.be/7hQy0ww64vQ)
 
 ### RS Airbags
 
